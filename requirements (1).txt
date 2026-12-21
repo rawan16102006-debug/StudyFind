@@ -1,0 +1,24 @@
+# StudyFind - Python dependencies (tested with Python 3.12)
+# Install:  pip install -r requirements.txt
+
+# PDF text extraction, slide rendering and highlighting
+pypdf>=4.0
+pypdfium2>=4.30
+Pillow>=10.1
+
+# Text processing (Porter stemmer, no NLTK data download needed)
+nltk>=3.8
+
+# Statistics, result tables and charts
+numpy>=1.26
+pandas>=2.1.1
+matplotlib>=3.8
+jinja2>=3.1          # styled ablation table
+
+# Notebook and interactive search box
+notebook>=7.0
+ipython>=8.18
+ipywidgets>=8.1
+
+# Only needed when USE_SAMPLE_IR = True
+requests>=2.31
